@@ -27,4 +27,4 @@
 
 ----
 
-* James' time-telling variable is undergoing beta testing, and is currently unusable.
+*James' time-telling variable is undergoing beta testing, and is currently unusable.
