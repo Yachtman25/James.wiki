@@ -16,8 +16,8 @@ For a full list of James' capabilities and how to use them, [Click Here](Capabil
 
 #### Resources:
 
-Bug report and Q/A Email: [jamesbugreport@gmail.com](jamesbugreport@gmail.com)
+Bug report and Q/A Email: <jamesbugreport@gmail.com>
 
-My business Email: [lepkowskyr@gmail.com](lepkowskyr@gmail.com)
+My business Email: <lepkowskyr@gmail.com>
 
-Pandorabots website: [www.pandorabots.com](www.pandorabots.com)
+Pandorabots website: <www.pandorabots.com>
