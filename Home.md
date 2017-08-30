@@ -4,7 +4,7 @@
 
 ## Overview:
 
-James is an AI Chatbot capable of answering many questions given in the English language. 
+James is an AI Chatbot capable of answering many questions given in the English language.
 
 #### Capabilities
 
@@ -13,6 +13,8 @@ James' capabilities range from Simple to Intermediate arithmetic to listing the 
 Some highlights of James' capabilities include a database of Jokes, information on major countries, and the capability to search a topic on the internet.
 
 For a full list of James' capabilities and how to use them, [Click Here](Capabilities).
+
+#### 
 
 
 
