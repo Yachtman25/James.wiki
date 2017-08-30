@@ -14,8 +14,10 @@ Some highlights of James' capabilities include a database of Jokes, information 
 
 For a full list of James' capabilities and how to use them, [Click Here](Capabilities).
 
-#### 
+#### Resources:
 
+Bug report and Q/A Email: [jamesbugreport@gmail.com](jamesbugreport@gmail.com)
 
+My business Email: [lepkowskyr@gmail.com](lepkowskyr@gmail.com)
 
-
+Pandorabots website: [www.pandorabots.com](www.pandorabots.com)
