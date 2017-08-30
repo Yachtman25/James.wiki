@@ -1,7 +1,9 @@
 # Complete list of Capabilities:
 
+----
+
 1. James can answer a multitude of socially-based questions
-2. James can count to any number up to __
+2. James can count to any number
 3. James can tell the current date and time*
 4. James can respond to multiple greetings
 5. James knows the names of several colors
@@ -11,7 +13,7 @@
 9. James can list political and geographic information on the US, the UK, Mexico, China, Japan, Canada, the Philippines, Russia, Australia, France, and India
 10. James can define and explain several athletic sports
 11. James has a 5-try banning system to avoid bad language and vulgarity.
-12. James can search any topic on the internet via Google, Wikipedia, AOL Movies, Dictionary.com, or Dmoz.org
+12. James can search any topic on the internet via Google, Wikipedia, AOL Movies, Dictionary.com, or dmoz.org
 13. James has a database of currency information
 14. James can copy a user's input with copyme.aiml
 15. James can send an email with a custom subject
