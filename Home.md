@@ -20,4 +20,4 @@ Bug report and Q/A Email: <jamesbugreport@gmail.com>
 
 My business Email: <lepkowskyr@gmail.com>
 
-Pandorabots website: <www.pandorabots.com>
+Pandorabots website: <https://www.pandorabots.com>
