@@ -22,29 +22,37 @@
 
 **10.** copyme.aiml: Entertainment program; allows James to copy the last input as an output, repeatedly
 
-**11.** 
+**11.** currency.aiml: Currency information database
 
-**12.**
+**12.** howmany.aiml: Entertainment program; allows James to calculate numerical values based on real-world questions
 
-**13.**
+**13.** date.aiml: Allows James to tell the current date
 
-**14.**
+**14.** time.aiml: Allows James to tell the current time (Beta)
 
-**15.**
+**15.** email: Allows James to send emails with custom subjects
 
-**16.**
+**16.** emotions.aiml: Allows James to distinguish between several different emotions
 
-**17.**
+**17.** computers.aiml: Database of computer technology information
 
-**18.**
+**18.** science.aiml: Database of scientific information
 
-**19.**
+**19.** response.aiml: Allows James to repeat his last output
 
-**20.**
+**20.** request.aiml: Allows James to repeat his last input
 
-**21.**
+**21.** christmas.aiml: Allows James to calculate the amount of days until Christmas
 
-**22.**
+**22.** predicates.aiml: Callback file for user predicates
+
+**23.** jokes.aiml: Allows James to tell jokes
+
+**24.** knowledge.aiml: Database of general knowledge
+
+**25.** dictionary.aiml: Allows James to define words
+
+**26.** math.aiml: Allows James to calculate simple arithmetic equations
 
 ## SETS
 
