@@ -20,7 +20,7 @@
 
 **9.** xsearch.aiml: Program for internet searches
 
-**10.** copyme.aiml: Entertainment program; allows James to copy the last input as an output, repeatedly
+**10.** copyme.aiml: Entertainment program; allows James to copy the last input as an output, repeatedly, until the user inputs "Stop copying me" twice.
 
 **11.** currency.aiml: Currency information database
 
