@@ -60,14 +60,14 @@
 
 **2.** names.set: Database of common names
 
-**3.** greetings.set:  Database of common greetings
+**3.** greetings.set: Database of common greetings
 
-**4.** colors.set:  Database of colors
+**4.** colors.set: Database of colors
 
-**5.** activities.set:  Database of activities
+**5.** activities.set: Database of activities
 
 ## MAPS
 
-## SYSTEM
+**1.** statecapitals.map: Connects US states to their capitals
 
-## SUBSTITUTIONS
+**2.** contacts.map: Connects contacts to their contact information
