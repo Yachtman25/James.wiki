@@ -56,9 +56,18 @@
 
 ## SETS
 
+**1.** states.set: Database of US state names
+
+**2.** names.set: Database of common names
+
+**3.** greetings.set:  Database of common greetings
+
+**4.** colors.set:  Database of colors
+
+**5.** activities.set:  Database of activities
+
 ## MAPS
 
 ## SYSTEM
 
 ## SUBSTITUTIONS
-
