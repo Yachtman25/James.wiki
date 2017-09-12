@@ -1,1 +1,1 @@
-[Conversation with James on Pandorabots Playground Platform](https://i.imgur.com/GKPejG4.png)
+[](https://i.imgur.com/GKPejG4.png)
