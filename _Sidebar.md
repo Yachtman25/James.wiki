@@ -1,1 +1,0 @@
-[An Example of a Conversation with James via Pandorabots Playground Platform](https://i.imgur.com/GKPejG4.png)
