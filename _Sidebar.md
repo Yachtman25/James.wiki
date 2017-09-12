@@ -1,1 +1,1 @@
-![Example of Conversation with James via Pandorabots Playground Platform](https://imgur.com/GKPejG4)
+![](https://imgur.com/GKPejG4)
