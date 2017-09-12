@@ -1,1 +1,1 @@
-!(https://imgur.com/GKPejG4)
+[Imgur](https://i.imgur.com/GKPejG4.png)
