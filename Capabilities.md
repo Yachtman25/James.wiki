@@ -60,6 +60,7 @@ Philippines, Russia, Australia, France, and India
 **28.** James can list Memes
 
 **29.** James knows the names of several major Holidays
+
 ----
 
 ***James' time-telling variable is undergoing beta testing, and is currently unusable.**
