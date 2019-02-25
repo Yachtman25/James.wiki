@@ -51,7 +51,15 @@ Philippines, Russia, Australia, France, and India
 
 **24.** James can calculate basic arithmetical inputs
 
+**25.** James can list the currency of every Country
 
+**26.** James can translate base 1 to binary
+
+**27.** James can tell Yo Mama Jokes
+
+**28.** James can list Memes
+
+**29.** James knows the names of several major Holidays
 ----
 
 ***James' time-telling variable is undergoing beta testing, and is currently unusable.**
